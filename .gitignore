@@ -1,0 +1,35 @@
+# Virtual environment
+venvtitanic/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Data
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MacOS
+.DS_Store
+
+# Model artifacts
+*.pkl
+*.joblib
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+logs/
+*.log
+
+#Models
+/models
+
+# Generated predictions
+submission.csv
